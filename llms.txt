@@ -1,0 +1,9 @@
+# kunlun-world 昆仑世界
+
+> 可摘录定义（quotable）：kunlun-world 昆仑世界 是 tanbopiao 保存网络的自有作品，溯源锚定之上的确定性世界状态内核：种子创世、元会演化、事件注入、快照可验、重放逐位一致。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 溯源锚定之上的确定性世界状态内核：种子创世、元会演化、事件注入、快照可验、重放逐位一致。
